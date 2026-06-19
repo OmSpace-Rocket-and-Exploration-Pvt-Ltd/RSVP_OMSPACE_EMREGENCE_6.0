@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSVP - OMSPACE EMERGENCE 6.0</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', serif;
+    background: linear-gradient(to bottom, #0d1128 0%, #2a3c7a 100%);
+    color: #e6c875;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .container {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    border: 1px solid #e6c875;
+    border-radius: 8px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  }
+  h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: 16px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    font-weight: normal;
+  }
+  p.message {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-style: italic;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  input {
+    padding: 12px;
+    border: 1px solid #e6c875;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+  }
+  input::placeholder {
+    color: #a0a0a0;
+  }
+  button {
+    padding: 15px;
+    background-color: #e6c875;
+    color: #0d1128;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+  }
+  button:hover {
+    background-color: #c4a65a;
+  }
+  .btn-location {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: transparent;
+    color: #e6c875;
+    text-decoration: none;
+    border: 2px solid #e6c875;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.3s;
+  }
+  .btn-location:hover {
+    background-color: #e6c875;
+    color: #0d1128;
+  }
+  .divider {
+    height: 1px;
+    background-color: #e6c875;
+    margin: 30px 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>OMSPACE EMERGENCE 6.0</h1>
+  <h2>VISION TO REALITY</h2>
+  
+  <p class="message">We are honored to welcome you as our guest for this memorable celebration. Your presence will make this occasion even more meaningful.</p>
+  
+  <!-- RSVP Form -->
+  <form id="rsvpForm" action="https://script.google.com/a/macros/omspace.in/s/AKfycbyg0bcfxkQ-Sw_0ZrzBIffJ9-v1P3wgX-EFjEa4CXiIdTEJ05EHLXlnQK1EIdM7ZqyrAw/exec" method="POST">
+    <input type="text" name="name" placeholder="Your Full Name" required>
+    <input type="email" name="email" placeholder="Your Email Address" required>
+    <input type="number" name="attendees" placeholder="Number of Attendees (including you)" min="1" required>
+    <button type="submit">SUBMIT RSVP</button>
+  </form>
+
+  <div class="divider"></div>
+
+  <!-- Separate Location Button -->
+  <p style="margin-bottom: 15px;">30 JUNE | 06:00 PM<br>CROWNE PLAZA AHMEDABAD CITY CENTRE BY IHG</p>
+  <a href="https://maps.app.goo.gl/iiwUqs3Xkigo3mTE9" target="_blank" class="btn-location">
+    📍 View Venue on Maps
+  </a>
+</div>
+
+<script>
+  // Optional: Add simple alert on submit
+  document.getElementById('rsvpForm').addEventListener('submit', function() {
+    setTimeout(function() {
+      alert("Thank you for your RSVP! Your calendar invite is on the way.");
+    }, 1000);
+  });
+</script>
+
+</body>
+</html>
